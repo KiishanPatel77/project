@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  background:#0f172a;
+  color:#ffffff;
+  font-family:Arial, sans-serif;
+}
+.contact-card{
+  background:#1e293b;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+.form-control{
+  background:#0f172a;
+  color:#fff;
+  border:none;
+  border-radius:12px;
+  padding:12px;
+}
+.form-control::placeholder{color:#94a3b8;}
+.btn-whatsapp{
+  background:#25D366;
+  color:#fff;
+  font-weight:bold;
+  border-radius:30px;
+}
+.btn-email{
+  background:#0d6efd;
+  color:#fff;
+  font-weight:bold;
+  border-radius:30px;
+}
+.map iframe{
+  width:100%;
+  height:300px;
+  border-radius:20px;
+  border:none;
+}
+footer{
+  background:#020617;
+  color:#94a3b8;
+  text-align:center;
+  padding:15px;
+}
+</style>
+</head>
+
+<body>
+</nav>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Kishan</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <!-- <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li> -->
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5">
+<div class="container">
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="contact-card">
+<h3 class="mb-4 text-center">Contact Me</h3>
+
+<input id="name" class="form-control mb-3" placeholder="Your Name">
+<input id="email" class="form-control mb-3" placeholder="Your Email">
+<input id="phone" class="form-control mb-3" placeholder="Phone Number">
+<textarea id="message" class="form-control mb-3" placeholder="Your Requirement"></textarea>
+
+<button class="btn btn-whatsapp w-100 mb-2" onclick="sendWhatsApp()">Send on WhatsApp</button>
+<button class="btn btn-email w-100" onclick="sendEmail()">Send on Email</button>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="map">
+<iframe src="https://www.google.com/maps?q=India&output=embed"></iframe>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>© 2025 Kishan Parsana | All Rights Reserved</footer>
+
+<script>
+function sendWhatsApp(){
+  let n = name.value;
+  let e = email.value;
+  let p = phone.value;
+  let m = message.value;
+
+  let num = "9313261381";
+
+  let text =
+  "📩 *New Client Inquiry*%0A%0A" +
+  "👤 *Name:* " + n + "%0A" +
+  "📧 *Email:* " + e + "%0A" +
+  "📞 *Phone:* " + p + "%0A%0A" +
+  "📝 *Requirement:*%0A" +
+  m + "%0A%0A" +
+  "🔗 Sent from website";
+
+  let url = "https://wa.me/" + num + "?text=" + text;
+  window.open(url, "_blank");
+}
+
+function sendEmail(){
+  let n = name.value;
+  let e = email.value;
+  let m = message.value;
+
+  let url =
+  "mailto:parsanakishan68@gmail.com" +
+  "?subject=New Client - " + n +
+  "&body=Name: " + n + "%0AEmail: " + e + "%0A%0AMessage:%0A" + m;
+
+  window.open(url);
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

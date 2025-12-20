@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Services</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Custom CSS -->
+<style>
+body{
+    background:#0f172a;
+    color:#e5e7eb;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Section spacing */
+.section-padding{
+    padding:80px 0;
+}
+
+/* Service Cards */
+.service-card{
+    background:#020617;
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:all 0.4s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.8);
+}
+
+.service-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.service-card h5{
+    color:#38bdf8;
+    margin-top:10px;
+}
+
+.service-card p{
+    font-size:14px;
+    color:#cbd5f5;
+}
+
+/* Footer */
+footer{
+    background:#020617;
+    text-align:center;
+    padding:15px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-info" href="index.html">Kishan</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Services Section -->
+<div class="container section-padding">
+<h2 class="text-center fw-bold mb-5 text-info">Our Services</h2>
+
+<div class="row g-4">
+
+<!-- Frontend -->
+<div class="col-md-4">
+  <div class="card service-card text-center">
+    <!-- <img src="https://images.unsplash.com/photo-1523437113738-bbd3cc89fb19" alt="Frontend Development"> -->
+   <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Frontend Development">
+
+    <div class="card-body">
+      <h5>Frontend Development</h5>
+      <p>Modern, responsive and user-friendly UI using HTML, CSS, Bootstrap & JavaScript.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Backend -->
+<div class="col-md-4">
+  <div class="card service-card text-center">
+    <!-- <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c" alt="Backend Development"> -->
+   <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051" alt="Backend Development">
+  
+    <div class="card-body">
+      <h5>Backend Development</h5>
+      <p>Secure and scalable backend using databases, APIs and server-side logic.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Full Stack -->
+<div class="col-md-4">
+  <div class="card service-card text-center">
+    <!-- <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="Full Stack Development"> -->
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Full Stack Development">
+
+    <div class="card-body">
+      <h5>Full Stack Development</h5>
+      <p>Complete web solutions from frontend design to backend development.</p>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<footer>© 2025 Kishan Parsana | All Rights Reserved</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
